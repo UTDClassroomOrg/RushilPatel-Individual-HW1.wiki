@@ -33,5 +33,5 @@
 -----
 ## Usecase Diagram
 
-![Usecase Diagram](UsecaseDiagram.png)
+<img src="https://github.com/UTDClassroomOrg/RushilPatel-Individual-HW1/blob/main/UsecaseDiagram.png" alt="Usecase Diagram" height="250"/>
 
