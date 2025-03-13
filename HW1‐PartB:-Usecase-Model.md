@@ -12,7 +12,7 @@
 | **TUCBW:** The player selects a tower and is prompted to answer a cybersecurity-related question (e.g., binary to decimal conversion, phishing detection). |
 | **TUCEW:** If the player answers correctly, the tower is upgraded to a more powerful version. If incorrect, the upgrade is denied, and feedback is given. |
 
-
+-----
 # Use Case Text (Expanded) using the Two-Column Format
 
 | **UC1: Player places a cybersecurity tower** |
@@ -30,5 +30,8 @@
 | **Postconditions:** The tower is placed successfully and begins defending the network from cyber threats.|
 |-----------------------------------------------|
 
+-----
+## Usecase Diagram
 
+![Usecase Diagram](UsecaseDiagram.png)
 
