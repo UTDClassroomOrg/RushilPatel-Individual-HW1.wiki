@@ -53,8 +53,6 @@
 - Tower attributes (attack speed, range, effect type)  
 - Wave properties (number of enemies, spawn rate, threat type)  
 
----
-
 ### **Classification of Elements**
 
 #### **Data-Field (Attributes & Stored Data)**
@@ -95,13 +93,13 @@
 - View  
 
 #### **Associations (Connections Between Classes & Actions)**
-- **Player places a tower**  
-- **Player upgrades a tower using cybersecurity knowledge**  
-- **Player answers a cybersecurity question**  
-- **Tower attacks incoming threats**  
-- **Tower slows down cyber threats**  
-- **Cyber Defense Game tracks player progress**  
-- **Cyber Defense Game provides real-time feedback on answers**  
-- **Cyber Defense Game adjusts difficulty settings**  
-- **Cyber Defense Game spawns waves of cyber threats**  
-- **Cyber Defense Game manages in-game currency for upgrades**  
+- Player places a tower  
+- Player upgrades a tower using cybersecurity knowledge
+- Player answers a cybersecurity question
+- Tower attacks incoming threats
+- Tower slows down cyber threats
+- Cyber Defense Game tracks player progress
+- Cyber Defense Game provides real-time feedback on answers
+- Cyber Defense Game adjusts difficulty settings
+- Cyber Defense Game spawns waves of cyber threats
+- Cyber Defense Game manages in-game currency for upgrades
